@@ -1,17 +1,70 @@
+# 📚 Dark‑Snake Wiki Index
 
-[Admin-Panel.md](https://github.com/user-attachments/files/20013778/Admin-Panel.md)
-[AOE-Effects.md](https://github.com/user-attachments/files/20013779/AOE-Effects.md)
-[Assets-Structure.md](https://github.com/user-attachments/files/20013780/Assets-Structure.md)
-[Bosses.md](https://github.com/user-attachments/files/20013782/Bosses.md)
-[Controls.md](https://github.com/user-attachments/files/20013783/Controls.md)
-[Customization.md](https://github.com/user-attachments/files/20013784/Customization.md)
-[Data-Saving.md](https://github.com/user-attachments/files/20013785/Data-Saving.md)
-[Debugging.md](https://github.com/user-attachments/files/20013786/Debugging.md)
-[Dev-Workflow.md](https://github.com/user-attachments/files/20013787/Dev-Workflow.md)
-[Enemies.md](https://github.com/user-attachments/files/20013788/Enemies.md)
-[Game-Logic.md](https://github.com/user-attachments/files/20013789/Game-Logic.md)
-[GPT-Support.md](https://github.com/user-attachments/files/20013790/GPT-Support.md)
-[Home.md](https://github.com/user-attachments/files/20013791/Home.md)
-[Level-Editor.md](https://github.com/user-attachments/files/20013792/Level-Editor.md)
-[System-Setup.md](https://github.com/user-attachments/files/20013793/System-Setup.md)
-[UI-Elements.md](https://github.com/user-attachments/files/20013794/UI-Elements.md)
+> *„Everything the code can’t tell you by itself.“*
+
+---
+
+## 🚀 Schnellstart
+- **[System‑Setup](System-Setup.md)**  
+  _Installation & Ordner‑Überblick_
+
+---
+
+## 🕹️ Core‑Gameplay
+- **[Game Logic](Game-Logic.md)**  
+  _Main‑Loop, State‑Machine & Collision‑Layers_
+- **[Controls](Controls.md)**  
+  _Tastenbelegung + GameState‑Enum_
+- **[Customization](Customization.md)**  
+  _Skins, Optionen & Slider_
+
+---
+
+## 👾 Content
+- **[Enemies](Enemies.md)**  
+  _NormalEnemy, Bolbu, Projektile_
+- **[Bosses](Bosses.md)**  
+  _AOE‑Angriffe, Flame‑Projectiles, Animation_
+- **[AOE Effects](AOE-Effects.md)**  
+  _Damage / Heal / Slow / Aura – inkl. Hintergrund‑Zonen_
+
+---
+
+## 🛠️ Tools
+- **[Level Editor](Level-Editor.md)**  
+  _F2‑Overlay, Tile‑Palette, JSON‑Export_
+- **[Admin Panel](Admin-Panel.md)**  
+  _Dev‑Shortcuts, Hitbox‑Toggle, Test‑Items_
+- **[UI Elements](UI-Elements.md)**  
+  _Button, Slider, Dropdown – Reusable Widgets_
+
+---
+
+## 🎨 Assets & Daten
+- **[Assets Structure](Assets-Structure.md)**  
+  _Grafik‑Ordner, Benennungskonventionen_
+- **[Data Saving](Data-Saving.md)**  
+  _settings.txt & leaderboard.txt Formate_
+
+---
+
+## 🧑‍💻 Development
+- **[Debugging](Debugging.md)**  
+  _Hitbox‑Overlay, AOE‑Testkeys, Self‑Kill Timer_
+- **[Dev Workflow](Dev-Workflow.md)**  
+  _Branch‑Regeln, PR‑Checklist, KS_TAG‑Codemarks_
+- **[GPT Support](GPT-Support.md)**  
+  _Wo und wie die KI half_
+
+---
+
+<details>
+<summary>ℹ️ Notizen für Maintainer</summary>
+
+* **Reihenfolge**: Seiten sind in der empfohlenen Lesereihenfolge sortiert.  
+* **Neue Datei?** – Einfach hier als Bullet einfügen, kurz beschreiben.  
+* **Icons**: Nutze GitHub‑Emojis für schnellen Wiedererkennungswert.  
+* **Links testen**: Jede Änderung → `Preview`‑Tab checken, 404s fixen.  
+* **Changelog**: Größere Wiki‑Updates im Pull‑Request erwähnen.
+
+</details>
